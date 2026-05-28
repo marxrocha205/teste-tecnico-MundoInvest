@@ -1,0 +1,39 @@
+# Ambientes Virtuais
+venv/
+env/
+.venv/
+
+# Arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Bancos de dados locais SQLite
+# Bloqueamos para que o banco local (com dados sensíveis ou de teste) não suba para o repositório
+*.db
+*.sqlite
+*.sqlite3
+mundo_invest.db
+test.db
+
+# Variáveis de Ambiente
+# Evita o vazamento de chaves secretas, senhas de banco ou tokens de API
+.env
+.env.local
+.env.*
+
+# Testes e Cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Configurações de IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos temporários do Sistema Operacional
+.DS_Store
+Thumbs.db
